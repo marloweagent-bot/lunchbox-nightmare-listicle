@@ -2,13 +2,8 @@
   "rewrites": [
     {
       "source": "/",
-      "has": [{ "type": "host", "value": "advertorial.lunchboxpacks.com" }],
-      "destination": "/advertorial.html"
-    },
-    {
-      "source": "/",
-      "has": [{ "type": "host", "value": "listicle.lunchboxpacks.com" }],
-      "destination": "/listicle.html"
+      "has": [{ "type": "host", "value": "festnightmare.lunchboxpacks.com" }],
+      "destination": "/index.html"
     }
   ],
   "headers": [
